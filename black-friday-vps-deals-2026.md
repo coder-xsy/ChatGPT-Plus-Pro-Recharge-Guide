@@ -1,4 +1,4 @@
-# 2026 黑五 VPS 购买指南（12 月 5 日更新）：最便宜的 VPS 渠道整理
+# 2026 黑五 VPS 购买指南（12 月 11 日更新）：最便宜的 VPS 渠道整理
 
 > 黑五 VPS 优惠 2026 · 黑五 VPS 推荐 · 最便宜 VPS · RackNerd 黑五 · 搬瓦工黑五 · CloudCone 黑五 · Hostinger 黑五 · VPS 续费同价 · CN2 GIA VPS · 美国 VPS 年付
 
