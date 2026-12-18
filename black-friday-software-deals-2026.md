@@ -168,7 +168,7 @@
 
 如果你是先来领 Google AI Pro、ElevenLabs 这些优惠，再想顺手开个 ChatGPT Plus，可以直接在自己的账号上开通，不用交账号密码：
 
-- ChatGPT Plus 1 个月 ¥139（官网 ¥168），Pro 5X ¥699、Pro 20X ¥1499、Pro 50X ¥3999
+- ChatGPT Plus 1 个月 ¥139（官网 ¥168），Pro 100 ¥699、Pro 200 ¥1199、Pro 500 ¥3499
 - 下单入口：[ProdClub](https://prodclub.ai/r/JFQ72K)，按页面三步走：免费账号检查 → 下单付款（支付宝）→ 提交 Session，1–2 分钟自动开通
 - 售后：30 天售后，正规充值不会掉订阅，掉订阅按剩余天数退赔；因违规被封号不在售后范围；发票另收 5% 税点
 - 详细说明见本仓库 [README.md](README.md)

@@ -937,7 +937,7 @@ VPS 买好之后，如果需要 ChatGPT Plus / Pro 订阅，可以看这里的�
 **[ChatGPT Plus / Pro 充值订阅开通 — ProdClub](README.md)**
 
 - 开通入口：https://prodclub.ai/r/JFQ72K
-- ChatGPT Plus ¥139 / Pro 5X ¥699 / Pro 20X ¥1,499 / Pro 50X ¥3,999，均为人民币，支付宝付款，订阅周期 1 个月
+- ChatGPT Plus ¥139 / Pro 100 ¥699 / Pro 200 ¥1,199 / Pro 500 ¥3,499，均为人民币，支付宝付款，订阅周期 1 个月
 - 订阅充到你自己的账号，无需提供 GPT 账号密码；30 天售后，正规充值不会掉订阅，掉订阅按剩余天数退赔
 
 ---
