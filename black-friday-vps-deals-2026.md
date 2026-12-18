@@ -930,7 +930,7 @@ Hostinger（到 12 月 14 日）、SmartHost（到 12 月 16 日）、Netfront 4
 
 ---
 
-## 账号有了，下一步：开通 ChatGPT
+## 账号有了，下一步：开通 ChatGPT 或者 Gemini
 
 VPS 买好之后，如果需要 ChatGPT Plus / Pro 订阅，可以看这里的开通介绍：
 
@@ -938,6 +938,7 @@ VPS 买好之后，如果需要 ChatGPT Plus / Pro 订阅，可以看这里的�
 
 - 开通入口：https://prodclub.ai/r/JFQ72K
 - ChatGPT Plus ¥139 / Pro 100 ¥699 / Pro 200 ¥1,199 / Pro 500 ¥3,499，均为人民币，支付宝付款，订阅周期 1 个月
+- Gemini Pro ¥188 / Gemini Ultra 5x ¥799 / Gemini Ultra 20x ¥1,588，均为人民币，支付宝付款，订阅周期 1 个月
 - 订阅充到你自己的账号，无需提供 GPT 账号密码；30 天售后，正规充值不会掉订阅，掉订阅按剩余天数退赔
 
 ---

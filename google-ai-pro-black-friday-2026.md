@@ -114,13 +114,14 @@ AI Pro 的 5TB 网盘最多能和 5 位家人共享，6 个人分摊 $99.99，�
 
 ---
 
-## 账号有了，下一步：开通 ChatGPT
+## 账号有了，下一步：开通 ChatGPT 或者 Gemini
 
 如果你除了 Gemini，还想用 ChatGPT Plus 或 Pro，可以看看本仓库 README 里的订阅开通方式：
 
 **👉 开通入口：https://prodclub.ai/r/JFQ72K**
 
 - ChatGPT Plus ¥139 / 月（原价 ¥168），Pro 100 ¥699 / 月、Pro 200 ¥1,199 / 月、Pro 500 ¥3,499 / 月，均为 1 个月，支付宝付款，充到你自己的账号。
+- Gemini Pro ¥188 / Gemini Ultra 5x ¥799 / Gemini Ultra 20x ¥1,588，均为人民币，支付宝付款，订阅周期 1 个月
 - Plus 支持直接升级 Pro，剩余 Plus 价值全额折算。
 - 30 天售后，正规充值不会掉订阅，万一掉订阅按剩余天数退赔；因自行违规操作导致被封号的不在售后范围。
 - 开通方式、价格和联系方式见 [README.md](README.md)，QQ：2586574619，Telegram：https://t.me/WPetee。

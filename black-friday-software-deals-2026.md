@@ -164,11 +164,12 @@
 4. **学生优惠别忘了**：Google AI Pro 美国大学生免费一年（SheerID 验证），Perplexity 教育版 Pro $10/月，DataCamp 学生常年 5 折，Adobe 学生最高 8 折。
 5. **黑五当天可能还有新价**：ChatGPT、Claude 今年到现在都没有黑五价，按往年也不会有；但其他软件可能在 11 月 27 日当天放出新的限时价，下单前再看一眼结账页。
 
-## 账号有了，下一步：开通 ChatGPT
+## 账号有了，下一步：开通 ChatGPT 或者 Gemini
 
 如果你是先来领 Google AI Pro、ElevenLabs 这些优惠，再想顺手开个 ChatGPT Plus，可以直接在自己的账号上开通，不用交账号密码：
 
 - ChatGPT Plus 1 个月 ¥139（官网 ¥168），Pro 100 ¥699、Pro 200 ¥1199、Pro 500 ¥3499
+- Gemini Pro ¥188 / Gemini Ultra 5x ¥799 / Gemini Ultra 20x ¥1,588，均为人民币，支付宝付款，订阅周期 1 个月
 - 下单入口：[ProdClub](https://prodclub.ai/r/JFQ72K)，按页面三步走：免费账号检查 → 下单付款（支付宝）→ 提交 Session，1–2 分钟自动开通
 - 售后：30 天售后，正规充值不会掉订阅，掉订阅按剩余天数退赔；因违规被封号不在售后范围；发票另收 5% 税点
 - 详细说明见本仓库 [README.md](README.md)
