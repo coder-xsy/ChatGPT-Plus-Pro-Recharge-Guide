@@ -1,4 +1,4 @@
-# 2026 黑五 VPS 购买指南（12 月 20 日更新）：最便宜的 VPS 渠道整理
+# 2026 黑五 VPS 购买指南（12 月 21 日更新）：最便宜的 VPS 渠道整理
 
 > 黑五 VPS 优惠 2026 · 黑五 VPS 推荐 · 最便宜 VPS · RackNerd 黑五 · 搬瓦工黑五 · CloudCone 黑五 · Hostinger 黑五 · VPS 续费同价 · CN2 GIA VPS · 美国 VPS 年付
 
@@ -940,6 +940,36 @@ Hostinger（到 12 月 14 日）、SmartHost（到 12 月 16 日）、Netfront 4
 
 ---
 
+## 二十八、12 月 21 日更新：全网核查，ByteVirt $11/年存疑移出确认名单
+
+**来源与说明：本次是 12 月 21 日上午全网核查，依据是 LowEndTalk、VPSls 等聚合站和帖子，Servitro 看了官方页；没有做结算页下单核实，库存按小时变，下单前以官方结算页为准。**
+
+### 12 月 20 日以来变了的
+
+- 更正一处：ByteVirt $11/年不能再当确认在售价。VPSls 商家页 12 月 19 日更新后最低已是 $16.88/年、无 $11/年台北款；库存监控站 12 月 21 日显示同配置台北 512MB 是 $11/半年且无库存。指南此前写的“$11/年”可能是把半年付误读成年付，或该款已下架，今天起移出确认最便宜名单，只保留存疑说明。
+- 其余最便宜名单没有确认变化：CloudServer $9/年（VPSls 12 月 20 日数据仍在列最低，库存和续费未核实）、RAVNIX $10/年（库存证据停在 12 月 1 日，未核实）、Servitro 1GB $12/年和 4GB $20/年（码 S8KQX51KF6，12 月 21 日上午官网价格未变、续费同价）、CentrixNodes $7/年（仅 IPv6）和 $0.75–$1.50/月（订购链接仍异常，库存未核实）、EnderHost 4GB $3.84/月（码 LETSPECIAL96，当前库存未核实），12 月 20–21 日都没找到涨价、售罄或下架的新消息；没确认有货的不写成已确认。
+- CloudCone 圣诞价 $13.59/年冲突加重：12 月 20 日中文汇总称 CloudCone 只是延续年末价 $12.24–$18.28/年、圣诞专场待发，官方仍无 $13.59 公告，不写成确认价。
+- ServerHost 圣诞 1GB $8.99/年（码 LETMEGA1GB899）仍只有单一第三方来源，官方未核实、结算页打不开；未核实前不进最便宜名单，其 4GB $25.99/年说法也不冲击 Servitro $20/年。
+- D4 Networks：第 15–21 天款仍未核实（核查时美国还是 12 月 20 日晚，第 21 天款可能还没发），帖子抓到的仍只有第 1 天原文，不写新价格；最后确认仍是第 14 天达拉斯 2GB 仅 IPv6 $12/年。
+- 新活动不冲击名单：EdgeNAT 12 月 20 日圣诞/新年全场 VPS 7 折（码 UEV7VM1YA5，称续费同价，到 2027 年 1 月 8 日），入门洛杉矶 1GB 折后 ¥28/月，远贵于现有最便宜，只适合看优化线路的人。DreamHost、Namecheap 假期促销 12 月 21 日（美国时间）结束，价格都不便宜，不进名单。搬瓦工、DMIT、HostDare 截至 12 月 20 日仍无圣诞/新年活动，DMIT 洛杉矶补货后又售罄。
+
+### 这次的最便宜（12 月 21 日，独立 IPv4/KVM 口径）
+
+- 年付带独立 IPv4：CloudServer $9/年（续费未写明，VPSls 12 月 20 日仍在列，库存未核实）；其次 RAVNIX $10/年（库存未核实）、Servitro 1GB $12/年续费同价（12 月 21 日官网确认）。ByteVirt $11/年与现行数据冲突，已移出确认名单。仅 IPv6 的 CentrixNodes 512MB $7/年更便宜，但没有 IPv4；NAT 共享 IP 的 natvps.cc 256MB $5.50/年品类不同，不混排。
+- 月付：CentrixNodes $0.75/月（512MB，仅 IPv6）、$1.50/月（1GB，独立 IPv4）、$2.49/月（2GB），订购链接异常、库存未核实；PrivateByte $1.99/月（512MB，独立 IPv4）；Webdock 2GB 约 $2.31/月（税前，12 月 16 日核查）。
+- 4GB 年付：Servitro $20/年（码 S8KQX51KF6，12 月 21 日官网价未变）；其次 VPSNerds $26/年（到 2027 年 1 月 2 日，时区未写）、EnderHost $30.60/年、CentrixNodes $40/年。
+- 4GB 月付：EnderHost $3.84/月（码 LETSPECIAL96，当前库存未核实）；其次 CentrixNodes $3.99/月、AlphaVPS 约 $4.28–4.29/月（税前）。NAT 的 natvps.cc 4GB $2.99/月品类不同，不混排。
+
+### 还在售 / 已过期（12 月 21 日）
+
+**还在售：** 上面最便宜名单里的商家 12 月 20–21 日都没找到价格变化（库存未核实的照旧标注）；RAKsmart 年末大促圣诞阶段到 12 月 31 日（美国时间）；Zenlayer 圣诞返现到 12 月 31 日（UTC）；Qyrax 买一送一到 12 月 29 日；EdgeNAT 7 折到 2027 年 1 月 8 日；Hostishere 圣诞 €25/年商家帖未写截止日，限 8 台。
+
+**已过期 / 售罄：** InMotion 黑五、Hostishere 免费升级福利、SmartHost、Netfront 码、Antihost 闪购、CometVPS、HostPapa 仍过期无复活；DreamHost、Namecheap 假期促销 12 月 21 日（美国时间）结束。
+
+**没核实 / 存疑：** ByteVirt $11/年（与 VPSls 和库存站冲突）；ServerHost 圣诞 $8.99/年；CloudCone $13.59/年圣诞价；Hostishere 12 月 31 日截止的第三方说法；RAKsmart 闪购续费；D4 第 15–21 天款；CloudServer $9、RAVNIX、IonSwitch 库存；CentrixNodes 订购链接和续费口径；natvps.cc 库存和结算价；其余和第二十七节相同。
+
+---
+
 ## 下单前检查清单
 
 ### 第 1 步：先看续费价，不是首年价
@@ -968,7 +998,7 @@ Hostinger（到 12 月 14 日）、SmartHost（到 12 月 16 日）、Netfront 4
 
 ### 黑五 VPS 最便宜的是哪款？
 
-截至 2026 年 12 月 20 日（VPSls、StackRates 等聚合站及部分官方页核查，未做结算页下单），年付带独立 IPv4 最便宜的是 CloudServer $9/年（1 核 / 1GB / 20GB SSD / 5TB，续费价未写明，库存未核实）；仅 IPv6 的 CentrixNodes $7/年（512MB，仅 IPv6）更便宜，但没有 IPv4，IonSwitch $7/年（512MB，NAT IPv4）是否在售未核实。SmartHost Basic $10.95/年已于 12 月 16 日 15:59（北京时间）过期。月付最便宜的是 CentrixNodes $0.75/月（512MB，仅 IPv6），带独立 IPv4 是 CentrixNodes $1.50/月（1GB）和 PrivateByte $1.99/月（512MB），2GB 是 Webdock 约 $2.31/月（税前）；4GB 月付最便宜是 EnderHost $3.84/月（码 LETSPECIAL96，循环价），其次 CentrixNodes $3.99/月；4GB 年付最便宜是 Servitro $20/年（码 S8KQX51KF6，循环价已确认），其次是 VPSNerds $26/年，再是 EnderHost $30.60/年（码 BFSpecial75，循环价）和 CentrixNodes $40/年。以上都是独立 IPv4/KVM 口径；NAT 共享 IP 的 natvps.cc 12 月 17 日降到 256MB $5.50/年、4GB $2.99/月，品类不同不混排。ServerHost 圣诞 1GB $8.99/年只有单一第三方来源、未核实，不算确认最便宜。
+截至 2026 年 12 月 21 日（VPSls、StackRates 等聚合站及部分官方页核查，未做结算页下单），年付带独立 IPv4 最便宜的是 CloudServer $9/年（1 核 / 1GB / 20GB SSD / 5TB，续费价未写明，库存未核实），其次 RAVNIX $10/年（库存未核实）、Servitro 1GB $12/年；此前写的 ByteVirt $11/年与 VPSls 12 月 19 日及库存站数据冲突，已移出确认名单；仅 IPv6 的 CentrixNodes $7/年（512MB，仅 IPv6）更便宜，但没有 IPv4，IonSwitch $7/年（512MB，NAT IPv4）是否在售未核实。SmartHost Basic $10.95/年已于 12 月 16 日 15:59（北京时间）过期。月付最便宜的是 CentrixNodes $0.75/月（512MB，仅 IPv6），带独立 IPv4 是 CentrixNodes $1.50/月（1GB）和 PrivateByte $1.99/月（512MB），2GB 是 Webdock 约 $2.31/月（税前）；4GB 月付最便宜是 EnderHost $3.84/月（码 LETSPECIAL96，循环价），其次 CentrixNodes $3.99/月；4GB 年付最便宜是 Servitro $20/年（码 S8KQX51KF6，循环价已确认），其次是 VPSNerds $26/年，再是 EnderHost $30.60/年（码 BFSpecial75，循环价）和 CentrixNodes $40/年。以上都是独立 IPv4/KVM 口径；NAT 共享 IP 的 natvps.cc 12 月 17 日降到 256MB $5.50/年、4GB $2.99/月，品类不同不混排。ServerHost 圣诞 1GB $8.99/年只有单一第三方来源、未核实，不算确认最便宜。
 
 ### RackNerd 黑五款续费会涨价吗？
 
@@ -1009,4 +1039,4 @@ VPS 买好之后，如果需要 ChatGPT Plus / Pro 订阅，可以看这里的�
 
 黑五 VPS 优惠 2026、黑五 VPS 推荐、2026 黑五 VPS、Black Friday VPS 2026、最便宜 VPS、VPS 年付特价、RackNerd 黑五、RackNerd 续费同价、搬瓦工黑五、搬瓦工 CN2 GIA、CloudCone 黑五、Hostinger 黑五、Contabo VPS、DMIT 黑五、VPS 续费涨价、CN2 GIA VPS、美国 VPS 年付、VPS 购买渠道、黑五服务器优惠。
 
-*价格截至 2026 年 12 月 20 日核查（第二十七节是全网核查，未做结算页下单），11 月 20 日第一版之后新增的优惠见第七节、第九节、第十节、第十一节、第十二节、第十三节、第十四节、第十五节、第十六节、第十七节、第十八节、第十九节、第二十节、第二十一节、第二十二节、第二十三节、第二十四节、第二十五节、第二十六节、第二十七节，库存和价格变得很快，下单前以官方结算页为准；配置、流量、续费和退款条款以商家活动页细则为准。*
+*价格截至 2026 年 12 月 21 日核查（第二十八节是全网核查，未做结算页下单），11 月 20 日第一版之后新增的优惠见第七节、第九节、第十节、第十一节、第十二节、第十三节、第十四节、第十五节、第十六节、第十七节、第十八节、第十九节、第二十节、第二十一节、第二十二节、第二十三节、第二十四节、第二十五节、第二十六节、第二十七节、第二十八节，库存和价格变得很快，下单前以官方结算页为准；配置、流量、续费和退款条款以商家活动页细则为准。*

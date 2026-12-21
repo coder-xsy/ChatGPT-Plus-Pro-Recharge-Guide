@@ -195,12 +195,12 @@ ChatGPT Plus **¥139/月**（原价 ¥168），ChatGPT Pro 100 **¥699/月**（�
 
 ## 更多教程
 
-- [如何注册苹果美区账号（2026最新教程）（12 月 20 日更新）](us-app-store-account.md)
-- [用 +86 手机号注册 Gmail 邮箱教程（2026）（12 月 20 日更新）](register-gmail-with-china-phone.md)
-- [2026 黑五 VPS 购买指南（12 月 20 日更新）：最便宜的 VPS 渠道整理](black-friday-vps-deals-2026.md)
-- [ChatGPT 常见报错自救手册（2026）：登录不上、请求太频繁、账号被封、Codex 模型容量不足怎么办（12 月 20 日更新）](chatgpt-common-errors-fix.md)
-- [谷歌 AI Pro 黑五半价攻略（2026）：AI Plus 只要 $2.5/月，AI Pro 年付 $99.99，老用户 11 月 26 日前领（12 月 20 日更新）](google-ai-pro-black-friday-2026.md)
-- [2026 黑五软件会员优惠整理（12 月 20 日更新）：AI 订阅、Adobe、VPN、密码管理](black-friday-software-deals-2026.md)
+- [如何注册苹果美区账号（2026最新教程）（12 月 21 日更新）](us-app-store-account.md)
+- [用 +86 手机号注册 Gmail 邮箱教程（2026）（12 月 21 日更新）](register-gmail-with-china-phone.md)
+- [2026 黑五 VPS 购买指南（12 月 21 日更新）：最便宜的 VPS 渠道整理](black-friday-vps-deals-2026.md)
+- [ChatGPT 常见报错自救手册（2026）：登录不上、请求太频繁、账号被封、Codex 模型容量不足怎么办（12 月 21 日更新）](chatgpt-common-errors-fix.md)
+- [谷歌 AI Pro 黑五半价攻略（2026）：AI Plus 只要 $2.5/月，AI Pro 年付 $99.99，老用户 11 月 26 日前领（12 月 21 日更新）](google-ai-pro-black-friday-2026.md)
+- [2026 黑五软件会员优惠整理（12 月 21 日更新）：AI 订阅、Adobe、VPN、密码管理](black-friday-software-deals-2026.md)
 
 ---
 
